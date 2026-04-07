@@ -18,7 +18,7 @@ I enjoy solving real-world problems and continuously improving my technical skil
 ---
 
 ## 🌐 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahana-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINK/) &nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahana-blue?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/YOUR-LINK/](https://www.linkedin.com/in/sahana-a-1b91b1268/)) &nbsp;&nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-sahana395-black?style=for-the-badge&logo=github)](https://github.com/sahana395) &nbsp;&nbsp;
 
 ---
