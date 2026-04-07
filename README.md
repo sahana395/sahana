@@ -1,58 +1,66 @@
 <div align="center">
 
 # 👋 Hi, I'm Sahana A  
-**Aspiring Software Developer | Data Analyst | IT Student**  
-Passionate about building real-world applications, solving problems, and working with data.
 
-📧 **sahanaanandhan1027@gmail.com** &nbsp;| &nbsp;📍 **Tamil Nadu, India**
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Aspiring+Software+Developer;Data+Analyst;Python+%7C+SQL+%7C+Java;Building+Real+World+Projects" />
+
+**💻 Aspiring Software Developer | 📊 Data Analyst | 🎓 IT Student**
+
+📧 **sahanaanandhan1027@gmail.com**  
+📍 Tamil Nadu, India  
+
+<img src="https://komarev.com/ghpvc/?username=sahana395&label=Profile%20views&color=0e75b6&style=flat" />
 
 </div>
 
 ---
 
 ## 💡 About Me  
-I'm a **final-year B.Tech Information Technology student** with strong skills in **Python, SQL, and Java**.  
-I am passionate about **Software Development, Data Analytics, and building impactful solutions**.  
-I enjoy solving real-world problems and continuously improving my technical skills.
+
+- 🎓 Final Year B.Tech Information Technology Student  
+- 💻 Interested in Software Development & Data Analytics  
+- 🧠 Strong in Python, SQL, Java  
+- 🚀 Building real-world projects  
 
 ---
 
 ## 🌐 Connect with Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahana-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sahana-a-1b91b1268/) &nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-sahana395-black?style=for-the-badge&logo=github)](https://github.com/sahana395) &nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahana-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sahana-a-1b91b1268/)  
+[![GitHub](https://img.shields.io/badge/GitHub-sahana395-black?style=for-the-badge&logo=github)](https://github.com/sahana395)  
 [![LeetCode](https://img.shields.io/badge/LeetCode-Sahana-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Sahanaanandhan/)
 
 ---
 
 ## 🛠️ Skills  
 
-### **Programming Languages:**  
-![Python](https://img.shields.io/badge/-Python-%233776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-%23ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-%2300758F?style=for-the-badge&logo=database&logoColor=white)
+### 💻 Programming  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)  
+![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=database&logoColor=white)  
 
 ---
 
-### **Web Technologies:**  
-![HTML](https://img.shields.io/badge/-HTML-%23E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-%231572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 🌐 Web  
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
 
 ---
 
-### **Tools & Technologies:**  
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-%23000000?style=for-the-badge&logo=github&logoColor=white)
-![DBMS](https://img.shields.io/badge/-DBMS-%23007ACC?style=for-the-badge)
-![Excel](https://img.shields.io/badge/-Excel-%23217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+### ⚙️ Tools  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)  
+![DBMS](https://img.shields.io/badge/DBMS-007ACC?style=for-the-badge)  
 
 ---
 
 ## 📊 LeetCode Stats  
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=dark&font=Fira+Code&ext=heatmap" />
+
+<img src="https://leetcode.com/u/Sahanaanandhan/?theme=dark&font=Fira+Code&ext=heatmap" />
+
 </div>
 
 ---
@@ -60,23 +68,13 @@ I enjoy solving real-world problems and continuously improving my technical skil
 ## 🚀 Projects  
 
 ### 🔥 Fire Detection System  
-Built using **Python & OpenCV** to detect fire in real-time using image processing.  
-✔ Real-time detection  
-✔ Improved safety monitoring  
-
----
+Python + OpenCV based real-time fire detection system  
 
 ### 🌐 Portfolio Website  
-Developed a **responsive personal portfolio** using HTML, CSS, and JavaScript.  
-✔ Clean UI design  
-✔ Mobile-friendly  
+Responsive personal portfolio using HTML, CSS, JS  
 
----
-
-### 📊 Data Analysis Project  
-Performed **data analysis using SQL & Python** to extract insights.  
-✔ Data cleaning & visualization  
-✔ Insight generation  
+### 📊 Data Analysis  
+SQL + Python based data insights project  
 
 ---
 
@@ -84,9 +82,9 @@ Performed **data analysis using SQL & Python** to extract insights.
 
 <div align="center">
 
-![Sahana's GitHub stats](https://github-readme-stats.vercel.app/api?username=sahana395&show_icons=true&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=sahana395&show_icons=true&theme=tokyonight" />
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sahana395&theme=tokyonight)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sahana395&theme=tokyonight" />
 
 </div>
 
@@ -94,14 +92,14 @@ Performed **data analysis using SQL & Python** to extract insights.
 
 ## 🎯 Goals  
 
-- Become a **Software Developer / Data Engineer**  
-- Build impactful real-world projects  
-- Continuously improve coding & problem-solving skills  
+- Become Software Developer / Data Engineer  
+- Build impactful projects  
+- Improve problem-solving daily  
 
 ---
 
-## 📩 Get in Touch  
+## 📩 Contact  
 
-[![Email](https://img.shields.io/badge/Email-sahanaanandhan1027@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahanaanandhan1027@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sahanaanandhan1027@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:sahanaanandhan1027@gmail.com)
 
 ---
