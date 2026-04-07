@@ -20,7 +20,8 @@ I enjoy solving real-world problems and continuously improving my technical skil
 ## 🌐 Connect with Me  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahana-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sahana-a-1b91b1268/) &nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-sahana395-black?style=for-the-badge&logo=github)](https://github.com/sahana395)
+[![GitHub](https://img.shields.io/badge/GitHub-sahana395-black?style=for-the-badge&logo=github)](https://github.com/sahana395) &nbsp;&nbsp;
+[![LeetCode](https://img.shields.io/badge/LeetCode-Sahana-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Sahanaanandhan/)
 
 ---
 
@@ -45,6 +46,14 @@ I enjoy solving real-world problems and continuously improving my technical skil
 ![GitHub](https://img.shields.io/badge/-GitHub-%23000000?style=for-the-badge&logo=github&logoColor=white)
 ![DBMS](https://img.shields.io/badge/-DBMS-%23007ACC?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/-Excel-%23217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+---
+
+## 📊 LeetCode Stats  
+
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=dark&font=Fira+Code&ext=heatmap" />
+</div>
 
 ---
 
